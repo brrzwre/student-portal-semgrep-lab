@@ -1,0 +1,7 @@
+{
+  "name": "student-portal-demo",
+  "version": "1.0.0",
+  "description": "Demo student portal for a secure design lab",
+  "private": true,
+  "scripts": { "start": "node server.js" }
+}

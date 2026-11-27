@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+uploads/
+uploads_secure/
+node_modules/
+semgrep-results.json
+semgrep-results.txt
+semgrep-summary.md
+semgrep-report.html
+semgrep-findings.csv
