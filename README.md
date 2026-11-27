@@ -18,3 +18,4 @@ python3 -m http.server 3000
 
 ## Security Testing
 This repository is configured to run Semgrep automatically using GitHub Actions.
+
